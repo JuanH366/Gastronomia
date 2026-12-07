@@ -1,0 +1,217 @@
+/* Importar fuente moderna desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* Reset básico para estandarizar márgenes */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos generales de la página */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fffaf0; /* Fondo crema suave */
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Encabezado y Navegación */
+header {
+    background-color: #b32400; /* Rojo gastronómico */
+    color: #ffffff;
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #ffcc00; /* Amarillo cálido */
+}
+
+/* Sección Principal / Hero */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../img/hero-bg.jpg') center/cover no-repeat;
+    color: #ffffff;
+    text-align: center;
+    padding: 5rem 1rem;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Botón llamativo */
+.btn {
+    display: inline-block;
+    background-color: #ff9900;
+    color: #ffffff;
+    padding: 0.8rem 1.8rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #e68a00;
+    transform: translateY(-2px);
+}
+
+/* Contenido Principal */
+main {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* Tarjetas de Recetas / Platos */
+.grid-platos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 2rem;
+}
+
+.tarjeta {
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.tarjeta-contenido {
+    padding: 1.2rem;
+}
+
+.tarjeta-contenido h3 {
+    color: #b32400;
+    margin-bottom: 0.5rem;
+}
+
+/* Pie de Página */
+footer {
+    background-color: #1a1a1a;
+    color: #aaaaaa;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 3rem;
+    font-size: 0.9rem;
+}
+/* ==========================================================
+   ESTILOS PARA UNIFORMIDAD DE IMÁGENES Y ACCESIBILIDAD
+   ========================================================== */
+
+/* Imagen destacada del Inicio (Hero) */
+.imagen-destacada {
+    width: 100%;
+    max-width: 800px;
+    height: 400px; /* Altura fija para la imagen del inicio */
+    object-fit: cover; /* Ajusta la imagen recortándola limpiamente sin deformarla */
+    border-radius: 8px;
+    display: block;
+    margin: 20px auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Contenedor de la lista de platos */
+.lista-platos {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+/* Tarjeta individual de cada plato */
+.detalle-plato {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    gap: 20px;
+}
+
+/* Imágenes de la sección Platos Típicos (Todas con el mismo tamaño exacto) */
+.imagen-plato {
+    width: 320px;        /* Ancho fijo estandarizado */
+    height: 220px;       /* Alto fijo estandarizado */
+    object-fit: cover;   /* Evita distorsión de la imagen */
+    flex-shrink: 0;      /* Impide que la imagen se reduzca en pantallas medianas */
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+/* Texto descriptivo al lado de la imagen */
+.contenido-plato {
+    padding: 20px;
+}
+
+.contenido-plato h3 {
+    margin-top: 0;
+    color: #b30000; /* Color rojo tradicional acorde al encabezado */
+}
+
+/* Diseño adaptable para pantallas pequeñas (móviles) */
+@media (max-width: 768px) {
+    .detalle-plato {
+        flex-direction: column;
+    }
+
+    .imagen-plato {
+        width: 100%;
+        height: 200px;
+        border-radius: 8px 8px 0 0;
+    }
+
+    .imagen-destacada {
+        height: 250px;
+    }
+}
+
+
+
+
+
+
+
+
